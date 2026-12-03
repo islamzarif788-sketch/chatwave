@@ -1,0 +1,6 @@
+{
+  "name": "ChatWave",
+  "description": "Real-time mobile messenger with chats, status updates, communities, and call logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

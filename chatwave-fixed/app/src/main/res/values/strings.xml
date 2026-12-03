@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ChatWave</string>
+    <string name="welcome_title">Welcome to ChatWave</string>
+    <string name="welcome_subtitle">Fast, private, real-time messaging, status updates, communities, and calls.</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="tab_chats">Chats</string>
+    <string name="tab_updates">Updates</string>
+    <string name="tab_communities">Communities</string>
+    <string name="tab_calls">Calls</string>
+    <string name="search_hint">Search…</string>
+    <string name="type_message_hint">Message</string>
+    <string name="no_chats_title">Start a conversation</string>
+    <string name="no_chats_subtitle">Tap the message button below to chat with yourself or other ChatWave users.</string>
+    <string name="settings_title">Settings</string>
+    <string name="sign_out">Sign out</string>
+</resources>
