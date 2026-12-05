@@ -12,7 +12,20 @@
           "package_name": "com.aistudio.chatwave.rkpqzm"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "314334708623-56j0nhitaddlt2kj5kunmc9qcnjjn08h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.chatwave.rkpqzm",
+            "certificate_hash": "3ec9aa3b857f0c36e60bf54c8d0212d9e6f9b53f"
+          }
+        },
+        {
+          "client_id": "314334708623-mdb16jqu1pe2r1plsmdedrkfpvcg4p58.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyBIvxwrJa8aW5tN_TdZFKe2zoha66Xmhks"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "314334708623-mdb16jqu1pe2r1plsmdedrkfpvcg4p58.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
