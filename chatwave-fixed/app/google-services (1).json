@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "314334708623",
+    "project_id": "chatwave-5d158",
+    "storage_bucket": "chatwave-5d158.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314334708623:android:682c4b7a291610a5af01fa",
+        "android_client_info": {
+          "package_name": "com.aistudio.chatwave.rkpqzm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIvxwrJa8aW5tN_TdZFKe2zoha66Xmhks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
