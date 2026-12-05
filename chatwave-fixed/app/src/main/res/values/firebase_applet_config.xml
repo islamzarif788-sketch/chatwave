@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <resources>
-    <string name="firestore_database_id" translatable="false">ai-studio-android-chatwave-981eacde-6e68-4672-a739-cb1211a27117</string>
+    <string name="firestore_database_id" translatable="false">(default)</string>
 </resources>
